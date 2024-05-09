@@ -1,6 +1,4 @@
-Welcome to the PythonForDataEngineeringCourse wiki!
-
-### Python for Data Engineering Course
+# Python for Data Engineering Course
 
 ## 01: Python Basics
 **Python Fundamentals**
