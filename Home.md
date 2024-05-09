@@ -2,7 +2,6 @@ Welcome to the PythonForDataEngineeringCourse wiki!
 
 ### Python for Data Engineering Course
 
----
 ## 01: Python Basics
 **Python Fundamentals**
 - [Introduction](https://github.com/behnamyazdan/PythonForDataEngineeringCourse/blob/main/01-PythonBasics/00-Introductoin.md)
@@ -25,7 +24,6 @@ Welcome to the PythonForDataEngineeringCourse wiki!
 
 **Assignment:** Ass1
 
---------
 ## 02: Data Manipulation and Analysis
 **Data Manipulation with Pandas**
 - Introduction to Pandas and its data structures (Series, DataFrame)
@@ -44,7 +42,6 @@ Welcome to the PythonForDataEngineeringCourse wiki!
 
 **Assignment:** Ass2
 
-----------
 ## 03: Data Visualization
 **Data Visualization with Matplotlib and Seaborn**
 - Data visualization basics
@@ -54,7 +51,6 @@ Welcome to the PythonForDataEngineeringCourse wiki!
 
 **Assignment:** Ass3
 
-----------
 ## 04: Web Scraping & APIs
 **Web Crawling with Requests, BeautifulSoup and Selenium**
 - Introduction to APIs
@@ -67,7 +63,6 @@ Welcome to the PythonForDataEngineeringCourse wiki!
 
 **Assignment:** Ass4
 
-----------
 ## 05: Object-Oriented Programming, Working with Data Sources and Storages, and Serialization
 **Object-Oriented Programming (OOP)**
 - Object-oriented programming concepts (classes, objects, inheritance, polymorphism)
@@ -81,7 +76,6 @@ Welcome to the PythonForDataEngineeringCourse wiki!
 
 **Assignment:** Ass5
 
---------------
 ## 06: SQL & NoSQL Databases with Python
 **Working with SQL Databases**
 - Introduction to SQL and relational databases
@@ -101,7 +95,6 @@ Welcome to the PythonForDataEngineeringCourse wiki!
 
 **Assignment:** Ass6
 
----------------
 ## 07: Building Data Pipelines
 **Data Pipelines**
 - ETL (Extract, Transform, Load)
@@ -111,7 +104,6 @@ Welcome to the PythonForDataEngineeringCourse wiki!
 
 **Assignment:** Ass7
 
---------
 ##  Capstone Project
 **Project Development**
 - Apply all the concepts learned in a real-world data engineering project
@@ -119,5 +111,3 @@ Welcome to the PythonForDataEngineeringCourse wiki!
 - Implement ETL pipelines, data processing, and analysis using Python libraries and tools
 
 **Project:** Final Project
-
---------
